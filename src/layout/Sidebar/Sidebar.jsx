@@ -1,14 +1,14 @@
-import { useContext, useEffect, useState } from "react";
-import { navigationLinks } from "../../data/data";
+import { useEffect, useState } from "react";
 import { personsImgs } from "../../utils/images";
-import "./Sidebar.css";
+import { navigationLinks } from "../../data/data";
+import "./Sidbar.css";
+import { useContext } from "react";
 import { SidebarContext } from "../../context/sidebarContext";
 
 const Sidebar = () => {
   const [activeLinkIdx] = useState(1);
   const [sidebarClass, setSidebarClass] = useState("");
   const { isSidebarOpen } = useContext(SidebarContext);
-  console.log(isSidebarOpen);
 
   useEffect(() => {
     if (isSidebarOpen) {
@@ -17,6 +17,7 @@ const Sidebar = () => {
       setSidebarClass("");
     }
   }, [isSidebarOpen]);
+
   return (
     <div className={`sidebar ${sidebarClass}`}>
       <div className="user-info">
