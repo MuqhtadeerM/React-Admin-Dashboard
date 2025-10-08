@@ -1,6 +1,6 @@
-import { useContext } from "react";
-import "./ContentTop.css";
 import { iconsImgs } from "../../utils/images";
+import "./ContentTop.css";
+import { useContext } from "react";
 import { SidebarContext } from "../../context/sidebarContext";
 
 const ContentTop = () => {
@@ -17,9 +17,8 @@ const ContentTop = () => {
         </button>
         <h3 className="content-top-title">Home</h3>
       </div>
-
       <div className="content-top-btns">
-        <button className="search-btn content-top-btn" type="button">
+        <button type="button" className="search-btn content-top-btn">
           <img src={iconsImgs.search} alt="" />
         </button>
         <button className="notification-btn content-top-btn">
