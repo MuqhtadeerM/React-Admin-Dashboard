@@ -19,7 +19,7 @@ const Loans = () => {
                 cx="105"
                 cy="105"
                 r="50"
-                style={{ percent: "50" }}
+                style={{ "--percent": "50" }}
               ></circle>
             </svg>
             <div className="number">
